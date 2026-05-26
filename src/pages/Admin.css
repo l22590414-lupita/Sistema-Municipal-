@@ -1,0 +1,127 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f1ea;
+}
+
+/* CONTENEDOR */
+.admin-container {
+  padding-top: 90px;
+}
+
+/* HEADER */
+.admin-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #7a1f2b;
+  color: white;
+  padding: 12px 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  box-sizing: border-box;
+  z-index: 1000;
+
+  border-bottom: 3px solid #c9a66b;
+}
+
+.header-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-regresar,
+.btn-logout {
+  padding: 6px 12px;
+  font-size: 13px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-regresar {
+  background: #f5e6d3;
+  color: #333;
+}
+
+.btn-logout {
+  background: #c0392b;
+  color: white;
+}
+
+.admin-content {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+  flex: 1;
+  min-width: 300px;
+  border-top: 5px solid #7a1f2b;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+
+.btn-crear {
+  width: 100%;
+  background: #7a1f2b;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-crear:hover {
+  background: #5e1620;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th {
+  background: #7a1f2b;
+  color: white;
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+  background: #f9f9f9;
+}
+
+.btn-delete {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-delete:hover {
+  background: #c0392b;
+}

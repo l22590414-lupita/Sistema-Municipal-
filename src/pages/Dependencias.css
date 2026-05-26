@@ -1,0 +1,39 @@
+.dep-container {
+  padding: 20px;
+  background: #f5f1ea;
+  font-family: Arial;
+  min-height: 100vh;
+}
+
+.dep-header {
+  background: #7a1f2b;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+
+.dep-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.dep-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.dep-card h3 {
+  color: #7a1f2b;
+  margin-bottom: 10px;
+}
+
+.dep-card p {
+  color: #444;
+  line-height: 1.6;
+}
