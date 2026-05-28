@@ -48,7 +48,7 @@ function PanelDepartamento() {
   function reasignarDepartamento(nuevoDepId) {
     if (!seleccionada) return;
 
-    axios.put(`http://localhost:5000/solicitudes/departamento/${seleccionada.id_solicitud}`, {
+    axios.put(`http://34.132.90.98:5000/solicitudes/departamento/${seleccionada.id_solicitud}`, {
       id_departamento: nuevoDepId,
       derivadaDe: departamentoId
     }).then(() => {
@@ -60,7 +60,7 @@ function PanelDepartamento() {
 
     if (!window.confirm("¿Seguro que quieres eliminar esta solicitud?")) return;
 
-    axios.delete(`http://localhost:5000/solicitudes/${id}`)
+    axios.delete(`http://34.132.90.98:5000/solicitudes/${id}`)
       .then(() => {
         cargarSolicitudes(); // recarga tabla
       })

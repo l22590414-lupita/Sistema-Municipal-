@@ -1,0 +1,24 @@
+version: "3.8"
+
+services:
+
+  db-server:
+    image: mariadb:latest
+    container_name: db-server
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: sistema_municipal
+    ports:
+      - "3306:3306"
+
+  mi-api:
+    build: ./backend
+    ports:
+      - "5000:5000"
+    depends_on:
+      - db-server
+
+  mi-front:
+    build: .
+    ports:
+      - "3000:3000"
