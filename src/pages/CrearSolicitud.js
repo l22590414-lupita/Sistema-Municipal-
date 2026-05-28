@@ -29,7 +29,7 @@ function CrearSolicitud() {
 
       // 🟢 CREAR CIUDADANO
       const ciudadano = await axios.post(
-        "http://34.132.90.98:5000/ciudadanos",
+        "http://34.28.181.147:5000/ciudadanos",
         {
           nombre,
           telefono,
@@ -41,7 +41,7 @@ function CrearSolicitud() {
 
       // 🟢 CREAR SOLICITUD (SIN id_departamento)
       await axios.post(
-        "http://34.132.90.98:5000/solicitudes",
+        "http://34.28.181.147:5000/solicitudes",
         {
           folio,
           tipo,

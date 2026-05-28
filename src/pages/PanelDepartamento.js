@@ -21,7 +21,7 @@ function PanelDepartamento() {
 
   function cargarSolicitudes() {
     axios
-      .get(`http://localhost:5000/solicitudes/departamento/${departamentoId}`)
+      .get(`http://34.28.181.147:5000/solicitudes/departamento/${departamentoId}`)
       .then(res => setSolicitudes(res.data))
       .catch(err => console.log(err));
   }
@@ -36,7 +36,7 @@ function PanelDepartamento() {
   function cambiarEstado() {
     if (!seleccionada || !nuevoEstado) return;
 
-    axios.put(`http://localhost:5000/solicitudes/estado/${seleccionada.id_solicitud}`, {
+    axios.put(`http://34.28.181.147:5000/solicitudes/estado/${seleccionada.id_solicitud}`, {
       estado: nuevoEstado
     }).then(() => {
       cargarSolicitudes();
@@ -48,7 +48,7 @@ function PanelDepartamento() {
   function reasignarDepartamento(nuevoDepId) {
     if (!seleccionada) return;
 
-    axios.put(`http://34.132.90.98:5000/solicitudes/departamento/${seleccionada.id_solicitud}`, {
+    axios.put(`http://34.28.181.147:5000/solicitudes/departamento/${seleccionada.id_solicitud}`, {
       id_departamento: nuevoDepId,
       derivadaDe: departamentoId
     }).then(() => {
@@ -60,7 +60,7 @@ function PanelDepartamento() {
 
     if (!window.confirm("¿Seguro que quieres eliminar esta solicitud?")) return;
 
-    axios.delete(`http://34.132.90.98:5000/solicitudes/${id}`)
+    axios.delete(`34.28.181.147:5000/solicitudes/${id}`)
       .then(() => {
         cargarSolicitudes(); // recarga tabla
       })

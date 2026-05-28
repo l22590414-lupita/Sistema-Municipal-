@@ -34,7 +34,7 @@ function Admin() {
     try {
 
       const respuesta = await axios.get(
-        "http://34.132.90.98:5000/usuarios"
+        "http://34.28.181.147:5000/usuarios"
       );
 
       setUsuarios(respuesta.data);
@@ -79,7 +79,7 @@ function Admin() {
       }
 
       await axios.post(
-        "http://34.132.90.98:5000/usuarios",
+        "http://34.28.181.147:5000/usuarios",
         {
           usuario: nuevoUsuario,
           password: nuevoPass,
@@ -112,7 +112,7 @@ function Admin() {
     try {
 
       await axios.delete(
-        `http://34.132.90.98:5000/usuarios/${id}`
+        `http://34.28.181.147:5000/usuarios/${id}`
       );
 
       obtenerUsuarios();
@@ -131,7 +131,7 @@ function Admin() {
     try {
 
       const respuesta = await axios.get(
-        "http://34.132.90.98:5000/solicitudes"
+        "http://34.28.181.147:5000/solicitudes"
       );
 
       setSolicitudes(respuesta.data);
